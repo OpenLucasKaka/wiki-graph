@@ -1,0 +1,191 @@
+{
+  "main": {
+    "id": "6821351df78ffdb2",
+    "type": "split",
+    "children": [
+      {
+        "id": "e54cf1d6e19d9d01",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a6f457145e8b9d8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "flutter/Runbook/如何学习项目并同步Wiki.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "如何学习项目并同步Wiki"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ac8dee1b706b597b",
+    "type": "split",
+    "children": [
+      {
+        "id": "4188e1ec4175a055",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8e69bcb214a1cf8e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "a1c4c09848dfd457",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "c0109ef6e36e6d62",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "700e664ac5a10445",
+    "type": "split",
+    "children": [
+      {
+        "id": "15d97d7ada639c30",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "14c3a3ea360a0920",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "flutter/Runbook/如何学习项目并同步Wiki.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "如何学习项目并同步Wiki 的反向链接列表"
+            }
+          },
+          {
+            "id": "745d18800619e48d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "flutter/Runbook/如何学习项目并同步Wiki.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "如何学习项目并同步Wiki 的出链列表"
+            }
+          },
+          {
+            "id": "19f70e561e89562a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1dbe2b4c3bfc284c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "f6e56b7fcd696e68",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "flutter/Runbook/如何学习项目并同步Wiki.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "如何学习项目并同步Wiki 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "a6f457145e8b9d8e",
+  "lastOpenFiles": [
+    "flutter/Architecture/启动流程-v4-flutter_beaver_app.md",
+    "flutter/Architecture/工作区结构.md"
+  ]
+}
